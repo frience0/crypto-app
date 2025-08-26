@@ -15,7 +15,7 @@ It’s designed with simplicity in mind, offering a smooth user experience for b
 
 - **Frontend:** Next.js / React, TailwindCSS
 - **Backend:** Node.js / Express
-- **Database:** MySQL / PostgreSQL (or MongoDB)
+- **Database:** PostgreSQL
 - **APIs:** Crypto price API (e.g., CoinGecko, Binance)
 
 ## 📦 Installation
